@@ -16,6 +16,11 @@ static void OnFrame(uintptr_t site) {
     if (!site) return;
     if (ml->KeyPressed(MOD, "show status")) g_show = !g_show;
     if (!g_show) return;
+    MLImGui g;                                                  // the game's ImGui context and allocator (sdk/modloader.h:71-86)
+    if (!ml->ImGui(&g)) return;
+    static bool allocSet = false;
+    if (!allocSet) { ImGui::SetAllocatorFunctions((ImGuiMemAllocFunc)g.alloc, (ImGuiMemFreeFunc)g.free, g.user); allocSet = true; }
+    ImGui::SetCurrentContext((ImGuiContext*)g.context);
     ImGui::SetNextWindowPos(ImVec2(16, 16), ImGuiCond_FirstUseEver);
     if (ImGui::Begin("##structures_status", nullptr, ImGuiWindowFlags_NoDecoration | ImGuiWindowFlags_NoInputs |
                      ImGuiWindowFlags_NoNav | ImGuiWindowFlags_AlwaysAutoResize)) {

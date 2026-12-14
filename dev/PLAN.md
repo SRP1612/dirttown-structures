@@ -16,7 +16,8 @@ alignments!"), with the owner's comments on it.
 Survey and Design already writes everything a bridge needs to know, so this mod can read it with no link to that DLL:
 
 - `Ctrl+E` exports: `.dtdesign` (v3: `radius`, `bank` columns), `.sticks.csv`, LandXML feature lines.
-- Per save: `sites\<site>\<save>_curve_radii.txt`, `<save>_curve_bank.txt`.
+- Per save: `<save>_curve_radii.txt`, `<save>_curve_bank.txt`, since SD 0.8.1 in
+  `<game>\mod_configs\survey_design\site_data\<site>\`. They are keyed by live stick ids, so read the `.dtdesign`.
 - Alignment maths (PIs, circular curves PC to PT, banks and runoff) is in its `mod/src/align.h`, `bank.h` and
   `proj.h` (MIT). Copy what is needed, with a note of where it came from, rather than linking the two mods.
 
@@ -45,7 +46,9 @@ Coordinates as Survey and Design: easting = x + E0, northing = -z + N0, elevatio
 - Do workshop items or other mods already place structures? Their methods may be reusable (algorithms, not code).
 - Multiplayer: does a structure need to be shared with guests, as Survey and Design shares owners files?
 
-## Research to do
+## Research
 
-- `dev/research/`: how the game stores and draws placed objects; whether the loader can spawn meshes and collision
-  (`docs\CODE_MODS.md`, `docs\LUAU.md` in the loader source).
+`dev/research/README.md` is the research plan (2026-12-14): findings, a test ladder of simplified versions for
+ghost forms, solid pieces, concrete and vehicles, and what still needs the game PC. Short version: ghosts as an
+ImGui overlay now; solid pieces as format-2 items (`.mesh` + `.walk.toml`) on `terrain.fill` benches; concrete as a
+ground material; a mixer truck as a format-2 item with a Luau-driven drum.
