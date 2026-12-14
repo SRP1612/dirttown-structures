@@ -27,6 +27,8 @@ Coordinates as Survey and Design: easting = x + E0, northing = -z + N0, elevatio
 
 ## Roadmap, easiest first
 
+The working list is now `MILESTONES.md` (one bullet per milestone); this roadmap is kept as background.
+
 1. **Skeleton** (done, untested): loads, logs, a key toggles a status window.
 2. **Read a design:** load a Survey and Design export, rebuild the alignments, list the roads on the status window.
 3. **Mark a bridge span:** pick a road and two stations (start, end); the mod finds where the design is above the
