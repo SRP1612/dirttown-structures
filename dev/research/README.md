@@ -11,6 +11,13 @@ Items marked **[GAME PC]** in the notes need the game PC or `dirttown.exe`.
 | [concrete_2026-12-14.md](concrete_2026-12-14.md) | concrete as ground material; delivery; curing |
 | [ghost_forms_2026-12-14.md](ghost_forms_2026-12-14.md) | drawing formwork outlines with the game camera; geometry from SD alignments |
 | [community_2026-12-14.md](community_2026-12-14.md) | the game's roadmap, existing mods (Bailey Bridges, Paving, Drainage Kit), questions for upstream |
+| [cranes_2026-12-14.md](cranes_2026-12-14.md) | cranes, erecting towers, gantries; lifting formwork and precast; the reuse-first policy |
+
+**Redo all of this on the game PC** with the game files (`tools\dt_files.py`), and add what was learned.
+
+**Use existing vehicles first.** If another mod already has a vehicle we need (crane, mixer, pump, flatbed), we
+use it and credit it instead of making our own, unless the way it is made does not work well with our system. See
+[cranes_2026-12-14.md](cranes_2026-12-14.md#policy-use-existing-vehicles-first).
 
 ## What we learned
 

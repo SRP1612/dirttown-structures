@@ -9,6 +9,8 @@ alignments!"), with the owner's comments on it.
 - A separate mod, not part of Survey and Design. It reads Survey and Design's designs instead of sharing code with it.
 - Cast in place before precast: ghost forms first, then an automatic build, then (maybe) concrete you pour and that
   hardens.
+- Use other mods' vehicles (cranes, mixers, flatbeds) when they exist, with credit; make our own only when theirs
+  don't work well with this mod (`dev/research/cranes_2026-12-14.md`).
 - Structures follow the design: a bridge deck takes the road's line, grade and bank from the alignment.
 
 ## Where the design comes from
