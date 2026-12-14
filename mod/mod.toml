@@ -1,0 +1,15 @@
+# Structures: bridges, retaining walls and culverts along Survey and Design alignments (idea stage).
+# Installed as <game>\mods\structures\ with structures.dll next to this file.
+name = "Structures"
+version = "0.0.1"
+author = "Stickypow"
+description = "Bridges along road alignments, retaining walls and culverts. Early skeleton: shows a status window only."
+loader = "4.0"
+enabled = true
+needs = ["structures.dll"]
+events = ["frame"]
+
+[[setting]]
+name = "show status"
+default = "Ctrl+Numpad1"
+help = "Shows or hides the Structures status window (Num Lock on; Survey and Design leaves Ctrl+Num1 free)."

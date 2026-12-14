@@ -1,0 +1,15 @@
+# build output
+mod/build/
+*.obj
+*.exp
+*.lib
+*.pdb
+dist/
+# game data stays local
+*.save
+*.save.tmp
+backups/
+# python
+__pycache__/
+*.pyc
+.claude/
