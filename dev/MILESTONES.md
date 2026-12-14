@@ -32,3 +32,11 @@ hand; each gets its own plan before work starts. Background: `PLAN.md`, `researc
 
 - **Vehicle package:** mixer, pump, flatbed, crane; reuse other mods' vehicles first.
 - **Road water and cross slope:** make the game's water flow follow crowns and superelevation on two-lane roads.
+
+## Ecosystem (plan, later)
+
+- **Hub repo:** a small `dirttown-civil` repo for a civil/structural package set: index of the mods, shared
+  conventions (coordinates, file formats, data folders), cross-mod roadmap; mods stay separate and talk through files.
+- **Shared code later:** move SD's alignment headers into a header-only core in the hub once two or three mods use them.
+- **Repo cleanup later:** each mod's repo keeps to its own features and only mentions its links to the others once
+  those links exist.
