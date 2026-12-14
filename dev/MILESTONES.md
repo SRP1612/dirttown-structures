@@ -1,21 +1,34 @@
 # Milestones (draft, 2026-12-14)
 
-One bullet per milestone, roughly in order. To be tweaked by hand, then each milestone gets its own plan.
-Background: `PLAN.md` (roadmap) and `research/README.md` (test ladder).
+Prototype first, refine later. In the prototype everything is placed instantly to test logic and behaviour; physical
+models, collisions, pouring and machines come in the refinement phase. One bullet per milestone, to be tweaked by
+hand; each gets its own plan before work starts. Background: `PLAN.md`, `research/README.md`.
 
-- **M0 Skeleton in game:** the built DLL loads, logs and shows its status window in game (builds on the code-only PC already).
-- **M1 Game files:** extract and read the game's machine, material and format-2 example files on the game PC; notes only.
-- **M2 Rung-0 tests:** run the four rung-0 tests (truck on a trailer, materials under the player, list machines, re-skin a truck) and write down the results.
-- **M3 Read a design:** load a Survey and Design `.dtdesign` export and list its roads on the status window.
-- **M4 First ghost:** draw one wireframe box in the world at a fixed point, then at the player.
-- **M5 Ghost deck:** draw a deck outline between two clicked points, then along an alignment with grade and bank.
-- **M6 Ghost bridge:** add piers at a spacing and abutments at the span ends.
-- **M7 First solid piece:** a plain grey deck box as a format-2 item, spawned and placed by the mod.
-- **M8 Solid deck on the alignment:** place deck segments along the alignment on `terrain.fill` benches.
-- **M9 Auto-built bridge:** turn a ghost bridge into solid pieces and ground fills with one command.
-- **M10 Retaining wall:** ghost and auto-build a wall along a design line with a top height.
-- **M11 Culvert:** a pipe or box under a road between two points (reuse the game's creek pipes if possible).
-- **M12 Concrete:** pour concrete as a ground material into footings and fills, and let it harden.
-- **M13 Mixer truck:** use an existing mod's mixer or make one, needed for pouring.
-- **M14 Precast:** set beams, wall panels and culvert sections with a crane.
-- **M15 Multiplayer:** guests see and drive on placed structures.
+## Phase 1: prototype (piecemeal, placed instantly)
+
+- **P0 Skeleton in game:** the DLL loads, logs and shows its status window (builds already).
+- **P1 Link to Survey and Design:** read an SD design (alignments, stations, grade, bank) into this mod.
+- **P2 First ghost:** one wireframe box in the world at a fixed point, then at the player.
+- **P3 Ghost on the design:** a ghost element placed at a station and offset of an SD alignment.
+- **P4 Static-ish placement:** turn a ghost into a plain solid block instantly and check it stays put.
+- **P5 Footings:** a spread footing as a ghost and an instant block, with a quick stake-out of its corners.
+- **P6 Foundations:** a few pre-configured foundation layouts (strip, slab, pad grid) for future walls and buildings.
+- **P7 Retaining wall:** a wall along a design line with a top height, ghost and instant.
+- **P8 Box culvert:** a box under a road between two points with inlet and outlet inverts, ghost and instant.
+- **P9 Pipe culvert:** the same with a round pipe (check the game's creek pipes first).
+- **P10 Bridge:** abutments, piers and a deck along an alignment, ghost and instant.
+- **P11 CIP or precast:** each element can be marked cast-in-place or precast (precast splits it into pieces).
+- **P12 Cement liquid test:** can we add our own liquid or ground material with properties (flows, then sets)?
+
+## Phase 2: refinement (after the logic is proven)
+
+- **R1 Models:** real meshes for each element instead of plain blocks.
+- **R2 Collisions and physics:** elements you can drive on that don't creep or jitter.
+- **R3 Pour and cure:** CIP elements filled with the cement liquid, hardening over time.
+- **R4 Precast setting:** precast pieces lifted and set by cranes.
+- **R5 Multiplayer:** guests see and use placed structures.
+
+## Related mods (may be separate, work together)
+
+- **Vehicle package:** mixer, pump, flatbed, crane; reuse other mods' vehicles first.
+- **Road water and cross slope:** make the game's water flow follow crowns and superelevation on two-lane roads.
